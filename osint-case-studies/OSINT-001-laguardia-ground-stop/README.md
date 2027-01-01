@@ -20,8 +20,6 @@ I was working at LaGuardia that day and witnessed the disruption caused by the g
 - Secondary sources suggest it ended around 11:47–11:48 AM, approximately 12–13 minutes ahead of schedule.
 - Approximately 180 cancellations and over 230 delays were reported at LGA by 2 PM.
 
-![Incident overview](visuals/incident-overview.svg)
-
 ## 1. Research & Evidence Collection
 
 I reviewed FAA advisories, historical METAR observations, aviation publications and flight-tracking statistics. I also collected eight supporting screenshots and compared reports to identify inconsistencies.
@@ -48,8 +46,6 @@ Official records were prioritized over secondary reporting. All timestamps were 
 | 2:00 PM | 180 cancellations and over 230 delays reported at LGA. |
 
 Using the reported 7:52 AM start, the estimated duration was 3 hours and 55–56 minutes, compared with the scheduled 4 hours and 8 minutes. The official termination time remains unconfirmed.
-
-![Scheduled versus estimated ground stop duration](visuals/ground-stop-duration.svg)
 
 ## 3. Intelligence Findings Log
 
