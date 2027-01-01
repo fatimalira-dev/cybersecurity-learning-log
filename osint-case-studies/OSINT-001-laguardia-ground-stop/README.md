@@ -10,7 +10,7 @@
 
 On Christmas Eve 2026, severe weather disrupted flight operations across LaGuardia, JFK and Newark airports. The FAA issued a Ground Delay Program followed by a ground stop at LaGuardia due to strong winds.
 
-Since I work at LaGuardia, I wanted to investigate what happened and explore how publicly available information could help security teams monitor incidents and prepare for operational disruptions.
+I was working at LaGuardia that day and witnessed the disruption caused by the ground stop firsthand. I wanted to investigate what happened and how publicly available information could help security teams monitor similar incidents.
 
 ### Key Findings
 
@@ -19,6 +19,8 @@ Since I work at LaGuardia, I wanted to investigate what happened and explore how
 - The ground stop was scheduled from 7:52 AM to noon after an extension.
 - Secondary sources suggest it ended around 11:47–11:48 AM, approximately 12–13 minutes ahead of schedule.
 - Approximately 180 cancellations and over 230 delays were reported at LGA by 2 PM.
+
+![Incident overview](visuals/incident-overview.svg)
 
 ## 1. Research & Evidence Collection
 
@@ -46,6 +48,8 @@ Official records were prioritized over secondary reporting. All timestamps were 
 | 2:00 PM | 180 cancellations and over 230 delays reported at LGA. |
 
 Using the reported 7:52 AM start, the estimated duration was 3 hours and 55–56 minutes, compared with the scheduled 4 hours and 8 minutes. The official termination time remains unconfirmed.
+
+![Scheduled versus estimated ground stop duration](visuals/ground-stop-duration.svg)
 
 ## 3. Intelligence Findings Log
 
@@ -95,6 +99,8 @@ Historical KLGA weather observations provided additional evidence of the conditi
 | 11:51 AM | 24 | 35 | 1.25 |
 | 12:51 PM | 15 | 28 | 4 |
 | 1:51 PM | 17 | 31 | 3 |
+
+![Wind observations throughout the incident](visuals/wind-observations.svg)
 
 ### METAR Evidence
 
@@ -221,6 +227,3 @@ All dates refer to 2026. Subsequent retrieval attempts for the New York Post, Da
 
 The original FAA Advisory 047, official cancellation notice and independent government METAR records could not be verified. Wayback Machine archive submissions were unsuccessful, so permanent archive captures remain outstanding.
 
----
-
-*Independent OSINT project using publicly available information. No confidential company, employee or passenger information was used. This project does not represent an official CLEAR security assessment.*
